@@ -1,0 +1,135 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Roboto";
+}
+
+body {
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+    width: 100%;
+    max-width: 450px;
+    min-width: 306px;
+    height: 450px;
+    border-radius: 20px;
+    border: 1px solid white;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+#upper-main {
+    width: 100%;
+    background: #3F72EC;
+    height: 33%;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    margin-bottom: 40px;
+}
+
+#lower-main {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    height: 58%;
+    width: 100%;
+}
+
+#radius-user-pic {
+    width: 160px;
+    height: 160px;
+    display: flex;
+    position: relative;
+    top: 30px;
+    border-radius: 50%;
+}
+
+#user-pic {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    border: 5px solid #3F72EC;
+    background-color:  white;
+    padding: 3px;
+}
+
+.heading {
+    font-size: 27px;
+    margin-bottom: 7px;
+}
+
+#info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.pation {
+    font-size: 18px;
+    color: rgb(117, 117, 117);
+    margin-bottom: 25px;
+}
+
+img {
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+}
+
+.links {
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+}
+
+.btn{
+    width: 120px;
+    height: 40px;
+    border-radius: 20px;
+    color: white;
+    border: none;
+    background: #3F72EC;
+    cursor: pointer;
+    transition: all 0.5s ease-in-out;
+}
+
+.btn.active{
+     width: 120px;
+    height: 40px;
+    border-radius: 20px;
+    color: #3F72EC;
+    border: none;
+    background: white;
+    cursor: pointer;
+     transition: all 0.5s ease-in-out;
+}
+.btn:hover {
+    transform: scale(1.05);
+}
+
+.like-com-share{
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+    margin-top: 20px;
+}
+span{
+    font-size: 20px;
+}
